@@ -40,7 +40,7 @@ maker-tidy는 이런 것들을 **contract**로 정의해 절대 건드리지 않
 
 ```bash
 # Claude Code
-git clone https://github.com/<you>/maker-tidy ~/.claude/skills/maker-tidy
+git clone https://github.com/zazakbuilds/maker-tidy ~/.claude/skills/maker-tidy
 ```
 
 ## 사용
