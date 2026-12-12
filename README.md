@@ -76,6 +76,11 @@ KiCad 파일, CAD/메시(STEP/STL/F3D/SLDPRT), Gerber, G-code, 펌웨어 바이�
   표시되니 직접 플래시해서 확인하세요. 스킬은 업로드·시리얼 포트 접근을 하지 않습니다.
 - MATLAB은 헤드리스 체크가 없어 content op 전에 확인을 요청합니다.
 
+## 함께 보기: Awesome Agentic Hardware
+
+에이전트로 하드웨어를 만드는 오픈소스 도구 목록(코드 CAD, 헤드리스 FEA, 슬라이싱, PCB, 펌웨어, 로봇 시뮬레이션) →
+[`AWESOME-AGENTIC-HARDWARE.md`](AWESOME-AGENTIC-HARDWARE.md)
+
 ## License
 
 MIT. Structure and ideas adapted from Lakr233/maintainable-update (MIT, © 2026 Lakr233).
